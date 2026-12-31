@@ -1,0 +1,15 @@
+label,basis,method,detail,old_job,new_job,old_heading,new_heading,energy_label,H1z,old_ETOT,new_ETOT,dE,dF,dStress,stress_labels
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,lcao,mt_0d,detail,labels-old,labels-new,,MT       FORCE (eV/Angstrom),E_mt,-0.0112378848,-473.62659823666434,-473.62659823666434,0.0,0.0,,
+grids_lcao_cube_9_1_none_eq_0_detail,lcao,none,detail,labels-old,labels-new,,,,,-475.99666892027153,-475.99666892027153,0.0,0.0,,
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,lcao,pcc_0d,default,labels-old,labels-new,,,E_pcc,,-473.6247697887245,-473.6247697887245,0.0,0.0,,
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,lcao,pcc_0d,detail,labels-old,labels-new,,PCC      FORCE (eV/Angstrom),E_pcc,-0.0116504505,-473.6247697887245,-473.6247697887245,0.0,0.0,,
+grids_lcao_hex_15_1_mt_2d_eq_0_default,lcao,mt_2d,default,labels-old,labels-new,,,E_mt,,-478.7932280239958,-478.7932280239958,0.0,0.0,0.0,TOTAL-STRESS
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,lcao,mt_2d,detail,labels-old,labels-new,,MT       FORCE (eV/Angstrom),E_mt,-0.0589080913,-478.7932280239958,-478.7932280239958,0.0,0.0,0.0,OVERLAP STRESS / T STRESS / VNL STRESS / T_VNL STRESS / VL_dPHI STRESS / VL_dVL STRESS / HAR STRESS / EWALD STRESS / cc STRESS / XC STRESS / TOTAL STRESS / TOTAL-STRESS
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,lcao,pcc_2d,detail,labels-old,labels-new,,PCC      FORCE (eV/Angstrom),E_pcc,-0.0589080828,-478.79322802174977,-478.79322802174977,0.0,0.0,,
+grids_pw_cube_9_1_mt_0d_eq_0_detail,pw,mt_0d,detail,labels-old,labels-new,PCC      FORCE (eV/Angstrom),MT       FORCE (eV/Angstrom),E_mt,-0.0086305766,-470.6443321491576,-470.6443321491576,0.0,0.0,,
+grids_pw_cube_9_1_none_eq_0_detail,pw,none,detail,labels-old,labels-new,PCC      FORCE (eV/Angstrom),,,,-473.0172744224589,-473.0172744224589,0.0,0.0,,
+grids_pw_cube_9_1_pcc_0d_eq_0_default,pw,pcc_0d,default,labels-old,labels-new,,,E_pcc,,-470.6424245089752,-470.6424245089752,0.0,0.0,,
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,pw,pcc_0d,detail,labels-old,labels-new,PCC      FORCE (eV/Angstrom),PCC      FORCE (eV/Angstrom),E_pcc,-0.0090098205,-470.6424245089752,-470.6424245089752,0.0,0.0,,
+grids_pw_hex_15_1_mt_2d_eq_0_default,pw,mt_2d,default,labels-old,labels-new,,,E_mt,,-475.7769108727282,-475.7769108727282,0.0,0.0,0.0,TOTAL-STRESS
+grids_pw_hex_15_1_mt_2d_eq_0_detail,pw,mt_2d,detail,labels-old,labels-new,PCC      FORCE (eV/Angstrom),MT       FORCE (eV/Angstrom),E_mt,-0.0413481332,-475.7769108727282,-475.7769108727282,0.0,0.0,0.0,TOTAL-STRESS / KINETIC STRESS / LOCAL STRESS / HARTREE STRESS / NON-LOCAL STRESS / XC STRESS / EWALD STRESS / NLCC STRESS / TOTAL STRESS
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,pw,pcc_2d,detail,labels-old,labels-new,PCC      FORCE (eV/Angstrom),PCC      FORCE (eV/Angstrom),E_pcc,-0.0413630851,-475.7769153064908,-475.7769153064908,0.0,0.0,,

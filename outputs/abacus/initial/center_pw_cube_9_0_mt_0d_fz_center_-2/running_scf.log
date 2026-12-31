@@ -1,0 +1,311 @@
+                              ABACUS v3.11.0-beta16
+
+               Atomic-orbital Based Ab-initio Computation at UStc
+
+                     Website: http://abacus.ustc.edu.cn/
+               Documentation: https://abacus.deepmodeling.com/
+                  Repository: https://github.com/abacusmodeling/abacus-develop
+                              https://github.com/deepmodeling/abacus-develop
+                      Commit: unknown
+
+
+ ------------------------------------------------------------------------------------
+
+ READING GENERAL INFORMATION
+                           global_out_dir = OUT.MT/
+                           global_in_card = INPUT
+ Write Input parameters to file: OUT.MT/INPUT.info
+                              orbital_dir =
+                                    DRANK = 1
+                                    DSIZE = 2
+                                   DCOLOR = 1
+                                    GRANK = 1
+                                    GSIZE = 1
+
+ #ENERGY SOLVER# ksdft_pw
+ RUNNING WITH DEVICE  : CPU / AMD Ryzen Threadripper PRO 5995WX 64-Cores (x1)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                        #Setup Unitcell#                            |
+ | From the input file and the structure file we know the number of   |
+ | different elements in this unitcell, then we list the detail       |
+ | information for each element, especially the zeta and polar atomic |
+ | orbital number for each element. The total atom number is counted. |
+ | We calculate the nearest atom distance for each atom and show the  |
+ | Cartesian and Direct coordinates for each atom. We list the file   |
+ | address for atomic orbitals. The volume and the lattice vectors    |
+ | in real and reciprocal space is also shown.                        |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ READING UNITCELL INFORMATION
+                       Number of elements = 2
+                  Lattice constant (Bohr) = 1.88973
+              Lattice constant (Angstrom) = 1
+
+ READING ATOM TYPE 1
+                               Atom label = O
+                      L=0, number of zeta = 1
+                      L=1, number of zeta = 1
+                      L=2, number of zeta = 1
+            Number of atoms for this type = 1
+
+ READING ATOM TYPE 2
+                               Atom label = H
+                      L=0, number of zeta = 1
+                      L=1, number of zeta = 1
+                      L=2, number of zeta = 1
+            Number of atoms for this type = 2
+
+                        TOTAL ATOM NUMBER = 3
+
+ CARTESIAN COORDINATES ( UNIT =      1.88972612 Bohr )
+ atom                  x                  y                  z     mag
+    O     4.500000000000     4.500000000000     4.501333333337  0.0000
+    H     5.279999999995     4.690000000001     5.047333333334  0.0000
+    H     3.760000000007     4.290000000006     5.101333333329  0.0000
+
+ ATOMIC VELOCITIES
+ atom                 vx                 vy                 vz
+    O                  0                  0                  0
+    H                  0                  0                  0
+    H                  0                  0                  0
+
+                     Cell volume (Bohr^3) = 4919.54
+                        Cell volume (A^3) = 728.999
+
+ Lattice vectors: (Cartesian coordinate: in unit of a_0)
+                   +9                  +0                  +0
+                   +0                  +9                  +0
+                   +0                  +0                  +9
+ Reciprocal vectors: (Cartesian coordinate: in unit of 2 pi/a_0)
+            +0.111111                  -0                  +0
+                   -0           +0.111111                  -0
+                   +0                  -0           +0.111111
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                 #Read Pseudopotentials Files#                      |
+ | ABACUS supports norm-conserving (NC) pseudopotentials for both     |
+ | plane wave basis set and numerical atomic orbital basis set.       |
+ | In addition, ABACUS supports ultrasoft pseudopotentials (USPP)     |
+ | for plane wave basis set.                                          |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+                PAO radial cut off (Bohr) = 15
+
+                     Pseudopotential file = O_ONCV_PBE-1.0.upf
+                     Pseudopotential type = NC
+          Exchange-correlation functional = PBE
+                Nonlinear core correction = 0
+                        Valence electrons = 6
+                                     Lmax = 1
+                           Number of zeta = 0
+                     Number of projectors = 4
+                           L of projector = 0
+                           L of projector = 0
+                           L of projector = 1
+                           L of projector = 1
+                PAO radial cut off (Bohr) = 15
+
+                     Pseudopotential file = H_ONCV_PBE-1.0.upf
+                     Pseudopotential type = NC
+          Exchange-correlation functional = PBE
+                Nonlinear core correction = 0
+                        Valence electrons = 1
+                                     Lmax = 0
+                           Number of zeta = 0
+                     Number of projectors = 2
+                           L of projector = 0
+                           L of projector = 0
+         Number of pseudo atomic orbitals = 0
+               Occupied electronic states = 4
+     Number of electronic states (NBANDS) = 6
+ XC:	gga_x_pbe	gga_c_pbe
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |           #Setup Plane Waves of Charge/Potential#                  |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP PLANE WAVES FOR CHARGE/POTENTIAL
+  Energy cutoff for charge/potential (Ry) = 140
+            FFT grid for charge/potential = [ 72, 72, 72 ]
+           Number of FFT grids this proc. = 186624
+                Division for big FFT grid = [ 1, 1, 1 ]
+      FFT (big) grid for charge/potential = [ 72, 72, 72 ]
+     Number of FFT (big) grids this proc. = 186624
+                    Number of plane waves = 137545
+        Number of sticks on FFT x-y plane = 3233
+
+ PARALLEL PW FOR CHARGE/POTENTIAL
+     PROC   COLUMNS(POT)             PW
+        1           1617          68773
+        2           1616          68772
+ --------------- SUM -------------------
+        2           3233         137545
+
+                            Number of |g| = 855
+                                  Max |g| = 12.6543
+                                  Min |g| = 0.0123457
+ DONE : SETUP UNITCELL Time : 0.0532109 (SEC)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                       #Setup K-points#                             |
+ | We setup the k-points according to input parameters.               |
+ | The reduced k-points are set according to symmetry operations.     |
+ | We treat the spin as another set of k-points.                      |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+ SETUP K-POINTS
+                                    nspin = 1
+                   Input type of k points = Monkhorst-Pack(Gamma)
+                                   nkstot = 1
+           Number of irreducible k-points = 1
+
+ K-POINTS REDUCTION ACCORDING TO SYMMETRY
+     IBZ    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT  ibz2bz
+       1  0.00000000  0.00000000  0.00000000  1.0000       0
+
+                               nkstot now = 1
+ K-POINTS DIRECT COORDINATES
+ KPOINTS    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  1.0000
+
+ Write K-point information to file: OUT.MT/KPT.info
+
+       Number of k-points in this process = 1
+       Minimum distributed k-point number = 1
+
+ K-POINTS CARTESIAN COORDINATES
+ KPOINTS CARTESIAN_X CARTESIAN_Y CARTESIAN_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  2.0000
+
+
+ K-POINTS DIRECT COORDINATES
+ KPOINTS    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  2.0000
+
+ DONE : INIT K-POINTS Time : 0.0541436 (SEC)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ | Setup charge mixing parameters                                     |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+                              mixing_type = broyden
+                              mixing_beta = 0.35
+                               mixing_gg0 = 1
+                           mixing_gg0_min = 0.1
+                              mixing_ndim = 8
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |              #Setup Plane Waves of Wave Functions#                 |
+ | Use the kinetic energy cutoff and the lattice vectors to generate  |
+ | the dimensions of FFT grid, which is used to represent the wave    |
+ | functions of electrons.                                            |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP PLANE WAVES FOR WAVE FUNCTIONS
+     Energy cutoff for wavefunc (unit:Ry) = 35
+              FFT grid for wave functions = [ 72, 72, 72 ]
+              Number of total plane waves = 17077
+        Number of sticks on FFT x-y plane = 797
+
+ PARALLEL PW FOR WAVE FUNCTIONS
+     PROC   COLUMNS(POT)             PW
+        1            400           8538
+        2            397           8539
+ --------------- sum -------------------
+        2            797          17077
+ DONE : INIT PLANEWAVE Time : 0.0672487 (SEC)
+
+                                 init_chg = atomic
+ DONE : LOCAL POTENTIAL Time : 0.108788 (SEC)
+
+
+ SETUP NONLOCAL PSEUDOPOTENTIALS IN PLANE WAVE BASIS
+ O non-local projectors:
+ projector 1 L=0
+ projector 2 L=0
+ projector 3 L=1
+ projector 4 L=1
+ H non-local projectors:
+ projector 1 L=0
+ projector 2 L=0
+      TOTAL NUMBER OF NONLOCAL PROJECTORS = 12
+
+ Init Non-Local-Pseudopotential done.
+ DONE : NON-LOCAL POTENTIAL Time : 0.12582 (SEC)
+
+                                     npwx = 8538
+
+ WARNING:
+ init_wfc = atomic requires atomic pseudo wavefunctions(PP_PSWFC), but none available.
+ Automatically switch to random initialization.
+ Note: Random starting wavefunctions may slow down convergence.
+      For faster convergence, consider using:
+      1) A pseudopotential file that includes atomic wavefunctions (with PP_PSWFC), or
+      2) Numerical atomic orbitals with 'init_wfc = nao' or 'nao+random' if available.
+
+
+ Using RANDOM starting wave functions for all 6 bands
+ DONE : INIT BASIS Time : 0.125888 (SEC)
+
+ ================================================================
+ SELF-CONSISTENT
+ ================================================================
+ DONE : INIT SCF Time : 0.329997 (SEC)
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+[intermediate iterations omitted]
+ --> #ION MOVE#         1  #ELEC ITER#        26
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Average iterative diagonalization steps for k-points is 7
+ current threshold of diagonalizaiton is 1.94498e-13
+ Write Charge density restart file to file: OUT.MT/MT-CHARGE-DENSITY.restart
+               Electron density deviation = 6.19209e-13
+                          Diago Threshold = 1.94498e-13
+ ----------------------------------------------------------
+      Energy           Rydberg                 eV
+ ----------------------------------------------------------
+  E_KohnSham     -33.8480564426       -460.5264338450
+  E_KS(sigma->0) -33.8480564426       -460.5264338450
+  E_Harris       -33.8480567242       -460.5264376765
+  E_band         -8.2078952364        -111.6741438020
+  E_one_elec     -59.9167357750       -815.2090121000
+  E_Hartree      31.2875412838        425.6888378696
+  E_xc           -8.3072692098        -113.0261960733
+  E_Ewald        3.0880977405         42.0157252519
+  E_entropy(-TS) 0.0000000000         0.0000000000
+  E_descf        0.0000000000         0.0000000000
+  E_localpp      -82.0589010068       -1116.4686253107
+  E_exx          0.0000000000         0.0000000000
+  E_mt           0.0003095179         0.0042112068
+  E_Fermi        -0.5277273901        -7.1800994965
+  E_gap(k)       0.4428518957         6.0253091522
+ ----------------------------------------------------------
+
+ #SCF IS CONVERGED#
+ #TOTAL ENERGY# -460.52643384 eV
+ #FERMI ENERGY# -7.1800994965 eV
+ Write Eigenvalues and occupations to file: OUT.MT/eig_occ.txt
+
+ --------------------------------------------
+ !FINAL_ETOT_IS -460.526433844999 eV

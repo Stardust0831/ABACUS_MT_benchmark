@@ -1,0 +1,301 @@
+label,part,row,col,old,new
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,1,1,-0.000245858,-0.000245858
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,1,2,-0.3874731398,-0.3874731398
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,1,3,-0.3245759377,-0.3245759377
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,2,1,0.7344514417,0.7344514417
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,2,2,0.0305342035,0.0305342035
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,2,3,0.1145596226,0.1145596226
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,3,1,-0.0673256561,-0.0673256561
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,3,2,-0.330552004,-0.330552004
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,3,3,0.0210830822,0.0210830822
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,4,1,-0.6668799276,-0.6668799276
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,4,2,0.6874909404,0.6874909404
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,4,3,0.1889332329,0.1889332329
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,1,1,,-0.0154340967
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,1,2,,0.0096934898
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,1,3,,-0.2170095335
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,2,1,,0.0781053188
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,2,2,,0.0163877534
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,2,3,,-0.0112378848
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,3,1,,-0.0281790948
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,3,2,,-0.0762098817
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,3,3,,-0.0105718053
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,4,1,,-0.0529145448
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,4,2,,0.0622557191
+grids_lcao_cube_9_1_mt_0d_eq_0_detail,MT FORCE,4,3,,-0.0099586994
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,1,1,-0.001099368,-0.001099368
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,1,2,-0.387674929,-0.387674929
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,1,3,-0.3609257246,-0.3609257246
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,2,1,0.7134824737,0.7134824737
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,2,2,0.0262726003,0.0262726003
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,2,3,0.1267798525,0.1267798525
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,3,1,-0.0597078415,-0.0597078415
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,3,2,-0.3091745321,-0.3091745321
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,3,3,0.0330672413,0.0330672413
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,4,1,-0.6526752642,-0.6526752642
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,4,2,0.6705768607,0.6705768607
+grids_lcao_cube_9_1_none_eq_0_detail,TOTAL-FORCE,4,3,0.2010786309,0.2010786309
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,1,1,-0.0007482253,-0.0007482253
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,1,2,-0.3871625465,-0.3871625465
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,1,3,-0.3257306421,-0.3257306421
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,2,1,0.7322735686,0.7322735686
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,2,2,0.0301990374,0.0301990374
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,2,3,0.1148224344,0.1148224344
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,3,1,-0.0666197208,-0.0666197208
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,3,2,-0.3280468736,-0.3280468736
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,3,3,0.0214509332,0.0214509332
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,4,1,-0.6649056225,-0.6649056225
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,4,2,0.6850103827,0.6850103827
+grids_lcao_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,4,3,0.1894572745,0.1894572745
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,1,1,-0.0007482253,-0.0007482253
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,1,2,-0.3871625465,-0.3871625465
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,1,3,-0.3257306421,-0.3257306421
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,2,1,0.7322735686,0.7322735686
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,2,2,0.0301990374,0.0301990374
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,2,3,0.1148224344,0.1148224344
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,3,1,-0.0666197208,-0.0666197208
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,3,2,-0.3280468736,-0.3280468736
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,3,3,0.0214509332,0.0214509332
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,4,1,-0.6649056225,-0.6649056225
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,4,2,0.6850103827,0.6850103827
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,4,3,0.1894572745,0.1894572745
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,1,1,,-0.0024604761
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,1,2,,0.0015721453
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,1,3,,-0.2287626589
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,2,1,,0.0748829207
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,2,2,,0.0151551451
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,2,3,,-0.0116504505
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,3,1,,-0.0260593431
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,3,2,,-0.072548789
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,3,3,,-0.0108230549
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,4,1,,-0.04922642
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,4,2,,0.0581797166
+grids_lcao_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,4,3,,-0.0099956593
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,1,1,-0.0032387191,-0.0032387191
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,1,2,-0.3852902025,-0.3852902025
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,1,3,-0.3687716275,-0.3687716275
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,2,1,0.4006872939,0.4006872939
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,2,2,-0.0509585323,-0.0509585323
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,2,3,0.1215689578,0.1215689578
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,3,1,0.0386137669,0.0386137669
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,3,2,0.0025665812,0.0025665812
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,3,3,0.0350264565,0.0350264565
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,4,1,-0.4360623417,-0.4360623417
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,4,2,0.4336821536,0.4336821536
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,4,3,0.2121762132,0.2121762132
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,1,1,-6.3156211701,-6.3156211701
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,1,2,-1.1696507579,-1.1696507579
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,1,3,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,2,1,-1.1696507579,-1.1696507579
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,2,2,-7.6284713735,-7.6284713735
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,2,3,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,3,1,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,3,2,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,3,3,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,1,1,-0.0032387191,-0.0032387191
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,1,2,-0.3852902025,-0.3852902025
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,1,3,-0.3687716275,-0.3687716275
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,2,1,0.4006872939,0.4006872939
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,2,2,-0.0509585323,-0.0509585323
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,2,3,0.1215689578,0.1215689578
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,3,1,0.0386137669,0.0386137669
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,3,2,0.0025665812,0.0025665812
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,3,3,0.0350264565,0.0350264565
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,4,1,-0.4360623417,-0.4360623417
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,4,2,0.4336821536,0.4336821536
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,4,3,0.2121762132,0.2121762132
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,1,1,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,1,2,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,1,3,,-1.2706270425
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,2,1,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,2,2,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,2,3,,-0.0589080913
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,3,1,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,3,2,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,3,3,,-0.0541311208
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,4,1,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,4,2,,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,MT FORCE,4,3,,-0.0493541506
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,1,1,-6.3156211701,-6.3156211701
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,1,2,-1.1696507579,-1.1696507579
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,1,3,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,2,1,-1.1696507579,-1.1696507579
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,2,2,-7.6284713735,-7.6284713735
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,2,3,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,3,1,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,3,2,0.0,0.0
+grids_lcao_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,3,3,0.0,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,1,1,-0.0032387189,-0.0032387189
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,1,2,-0.3852902028,-0.3852902028
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,1,3,-0.3687716249,-0.3687716249
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,2,1,0.4006872987,0.4006872987
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,2,2,-0.0509585315,-0.0509585315
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,2,3,0.1215689568,0.1215689568
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,3,1,0.0386137651,0.0386137651
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,3,2,0.0025665769,0.0025665769
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,3,3,0.0350264557,0.0350264557
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,4,1,-0.4360623449,-0.4360623449
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,4,2,0.4336821574,0.4336821574
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,4,3,0.2121762124,0.2121762124
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,1,1,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,1,2,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,1,3,,-1.2706268813
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,2,1,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,2,2,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,2,3,,-0.0589080828
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,3,1,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,3,2,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,3,3,,-0.0541311121
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,4,1,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,4,2,,0.0
+grids_lcao_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,4,3,,-0.0493541413
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,1,1,-0.0053414769,-0.0053414769
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,1,2,-0.4187670204,-0.4187670204
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,1,3,-0.4607645771,-0.4607645771
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,2,1,0.6698394256,0.6698394256
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,2,2,0.0162529514,0.0162529514
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,2,3,0.1600214353,0.1600214353
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,3,1,-0.032452187,-0.032452187
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,3,2,-0.2438483938,-0.2438483938
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,3,3,0.0559196071,0.0559196071
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,4,1,-0.6320457618,-0.6320457618
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,4,2,0.6463624628,0.6463624628
+grids_pw_cube_9_1_mt_0d_eq_0_detail,TOTAL-FORCE,4,3,0.2448235348,0.2448235348
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,1,1,-0.0156694815,-0.0156694815
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,1,2,0.0099230055,0.0099230055
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,1,3,-0.2007430813,-0.2007430813
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,2,1,0.0780430427,0.0780430427
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,2,2,0.0164215557,0.0164215557
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,2,3,-0.0086305766,-0.0086305766
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,3,1,-0.0282098992,-0.0282098992
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,3,2,-0.0761439766,-0.0761439766
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,3,3,-0.0079644631,-0.0079644631
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,4,1,-0.0529305015,-0.0529305015
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,4,2,0.0622675931,0.0622675931
+grids_pw_cube_9_1_mt_0d_eq_0_detail,MT FORCE,4,3,-0.0073442094,-0.0073442094
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,1,1,-0.0060049254,-0.0060049254
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,1,2,-0.419038991,-0.419038991
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,1,3,-0.4896633231,-0.4896633231
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,2,1,0.6482503074,0.6482503074
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,2,2,0.0119218696,0.0119218696
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,2,3,0.1697684014,0.1697684014
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,3,1,-0.0247192096,-0.0247192096
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,3,2,-0.2219173167,-0.2219173167
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,3,3,0.0654177967,0.0654177967
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,4,1,-0.6175261724,-0.6175261724
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,4,2,0.6290344381,0.6290344381
+grids_pw_cube_9_1_none_eq_0_detail,TOTAL-FORCE,4,3,0.254477125,0.254477125
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,1,1,-0.0057210793,-0.0057210793
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,1,2,-0.4185474035,-0.4185474035
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,1,3,-0.4618825723,-0.4618825723
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,2,1,0.6677091099,0.6677091099
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,2,2,0.0159677405,0.0159677405
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,2,3,0.1602739318,0.1602739318
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,3,1,-0.0318202549,-0.0318202549
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,3,2,-0.2413884256,-0.2413884256
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,3,3,0.0562796913,0.0562796913
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,4,1,-0.6301677757,-0.6301677757
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,4,2,0.6439680886,0.6439680886
+grids_pw_cube_9_1_pcc_0d_eq_0_default,TOTAL-FORCE,4,3,0.2453289492,0.2453289492
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,1,1,-0.0057210793,-0.0057210793
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,1,2,-0.4185474035,-0.4185474035
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,1,3,-0.4618825723,-0.4618825723
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,2,1,0.6677091099,0.6677091099
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,2,2,0.0159677405,0.0159677405
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,2,3,0.1602739318,0.1602739318
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,3,1,-0.0318202549,-0.0318202549
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,3,2,-0.2413884256,-0.2413884256
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,3,3,0.0562796913,0.0562796913
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,4,1,-0.6301677757,-0.6301677757
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,4,2,0.6439680886,0.6439680886
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,TOTAL-FORCE,4,3,0.2453289492,0.2453289492
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,1,1,-0.0022624915,-0.0022624915
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,1,2,0.0015445645,0.0015445645
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,1,3,-0.2129188791,-0.2129188791
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,2,1,0.0749159181,0.0749159181
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,2,2,0.0151505483,0.0151505483
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,2,3,-0.0090098205,-0.0090098205
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,3,1,-0.0260263457,-0.0260263457
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,3,2,-0.0725533858,-0.0725533858
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,3,3,-0.0081824249,-0.0081824249
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,4,1,-0.0491934226,-0.0491934226
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,4,2,0.0581751198,0.0581751198
+grids_pw_cube_9_1_pcc_0d_eq_0_detail,PCC FORCE,4,3,-0.0073550293,-0.0073550293
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,1,1,-0.0026457992,-0.0026457992
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,1,2,-0.4240935237,-0.4240935237
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,1,3,-0.5506425396,-0.5506425396
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,2,1,0.3673268249,0.3673268249
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,2,2,-0.0427364554,-0.0427364554
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,2,3,0.1852543894,0.1852543894
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,3,1,0.076331121,0.076331121
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,3,2,0.056185264,0.056185264
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,3,3,0.0861425469,0.0861425469
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,4,1,-0.4410121467,-0.4410121467
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,4,2,0.410644715,0.410644715
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-FORCE,4,3,0.2792456033,0.2792456033
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,1,1,-50.9463725533,-50.9463725533
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,1,2,-1.1261333262,-1.1261333262
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,1,3,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,2,1,-1.1261333262,-1.1261333262
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,2,2,-52.1975566047,-52.1975566047
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,2,3,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,3,1,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,3,2,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_default,TOTAL-STRESS,3,3,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,1,1,-0.0026457992,-0.0026457992
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,1,2,-0.4240935237,-0.4240935237
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,1,3,-0.5506425396,-0.5506425396
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,2,1,0.3673268249,0.3673268249
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,2,2,-0.0427364554,-0.0427364554
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,2,3,0.1852543894,0.1852543894
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,3,1,0.076331121,0.076331121
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,3,2,0.056185264,0.056185264
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,3,3,0.0861425469,0.0861425469
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,4,1,-0.4410121467,-0.4410121467
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,4,2,0.410644715,0.410644715
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-FORCE,4,3,0.2792456033,0.2792456033
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,1,1,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,1,2,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,1,3,-1.1655265182,-1.1655265182
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,2,1,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,2,2,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,2,3,-0.0413481332,-0.0413481332
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,3,1,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,3,2,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,3,3,-0.0365698199,-0.0365698199
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,4,1,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,4,2,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,MT FORCE,4,3,-0.0317915074,-0.0317915074
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,1,1,-50.9463725533,-50.9463725533
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,1,2,-1.1261333262,-1.1261333262
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,1,3,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,2,1,-1.1261333262,-1.1261333262
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,2,2,-52.1975566047,-52.1975566047
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,2,3,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,3,1,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,3,2,0.0,0.0
+grids_pw_hex_15_1_mt_2d_eq_0_detail,TOTAL-STRESS,3,3,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,1,1,-0.0026607922,-0.0026607922
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,1,2,-0.4239610231,-0.4239610231
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,1,3,-0.5503111313,-0.5503111313
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,2,1,0.3673702152,0.3673702152
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,2,2,-0.0427622277,-0.0427622277
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,2,3,0.1851445779,0.1851445779
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,3,1,0.0763151725,0.0763151725
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,3,2,0.0560965271,0.0560965271
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,3,3,0.0860370989,0.0860370989
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,4,1,-0.4410245954,-0.4410245954
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,4,2,0.4106267237,0.4106267237
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,TOTAL-FORCE,4,3,0.2791294546,0.2791294546
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,1,1,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,1,2,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,1,3,-1.165356895,-1.165356895
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,2,1,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,2,2,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,2,3,-0.0413630851,-0.0413630851
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,3,1,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,3,2,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,3,3,-0.0365861144,-0.0365861144
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,4,1,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,4,2,0.0,0.0
+grids_pw_hex_15_1_pcc_2d_eq_0_detail,PCC FORCE,4,3,-0.0318091436,-0.0318091436

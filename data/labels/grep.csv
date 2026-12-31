@@ -1,0 +1,23 @@
+scope,count,pattern,exit,output_bytes
+files,40,banned name,1,0
+files,40,metadata,1,0
+current,4,banned name,1,0
+current,4,metadata,1,0
+draft,1,banned name,1,0
+draft,1,metadata,1,0
+c604d2adf34e0a586280cf940f6590422f102ea6,1,banned name,1,0
+c604d2adf34e0a586280cf940f6590422f102ea6,1,metadata,1,0
+b58f65e9b5689630ca3db079eb78649bccd77313,1,banned name,1,0
+b58f65e9b5689630ca3db079eb78649bccd77313,1,metadata,1,0
+4b4e4fa129478dadbacc9f071b56105aa91f369c,1,banned name,1,0
+4b4e4fa129478dadbacc9f071b56105aa91f369c,1,metadata,1,0
+77608108a98fbbef99f9158f569ad87cb921cb3b,1,banned name,1,0
+77608108a98fbbef99f9158f569ad87cb921cb3b,1,metadata,1,0
+b77d43d6f46fc8ff48e9caf9a55b4387a0200414,1,banned name,1,0
+b77d43d6f46fc8ff48e9caf9a55b4387a0200414,1,metadata,1,0
+8251d194211a4f8ad9c430883a1198945fc41f28,1,banned name,1,0
+8251d194211a4f8ad9c430883a1198945fc41f28,1,metadata,1,0
+46b233916a8192ec1f971e92076f45ca1bed33a1,1,banned name,1,0
+46b233916a8192ec1f971e92076f45ca1bed33a1,1,metadata,1,0
+75eeb561145e8b41f44af6de7b63b5355a7f1089,1,banned name,1,0
+75eeb561145e8b41f44af6de7b63b5355a7f1089,1,metadata,1,0

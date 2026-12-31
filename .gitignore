@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+/runs/
+/orbitals/
+OUT.*/
+*.cube
+*.restart
+*.wfc
+*.wfn

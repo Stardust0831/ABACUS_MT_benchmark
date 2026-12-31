@@ -1,0 +1,549 @@
+                              ABACUS v3.11.0-beta16
+
+               Atomic-orbital Based Ab-initio Computation at UStc
+
+                     Website: http://abacus.ustc.edu.cn/
+               Documentation: https://abacus.deepmodeling.com/
+                  Repository: https://github.com/abacusmodeling/abacus-develop
+                              https://github.com/deepmodeling/abacus-develop
+                      Commit: unknown
+
+
+ ------------------------------------------------------------------------------------
+
+ READING GENERAL INFORMATION
+                           global_out_dir = OUT.MT/
+                           global_in_card = INPUT
+ Write Input parameters to file: OUT.MT/INPUT.info
+                                    DRANK = 1
+                                    DSIZE = 2
+                                   DCOLOR = 1
+                                    GRANK = 1
+                                    GSIZE = 1
+
+ #ENERGY SOLVER# ksdft_lcao
+ RUNNING WITH DEVICE  : CPU / AMD Ryzen Threadripper PRO 5995WX 64-Cores (x1)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                        #Setup Unitcell#                            |
+ | From the input file and the structure file we know the number of   |
+ | different elements in this unitcell, then we list the detail       |
+ | information for each element, especially the zeta and polar atomic |
+ | orbital number for each element. The total atom number is counted. |
+ | We calculate the nearest atom distance for each atom and show the  |
+ | Cartesian and Direct coordinates for each atom. We list the file   |
+ | address for atomic orbitals. The volume and the lattice vectors    |
+ | in real and reciprocal space is also shown.                        |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ READING UNITCELL INFORMATION
+                       Number of elements = 2
+                  Lattice constant (Bohr) = 1.88973
+              Lattice constant (Angstrom) = 1
+
+ READING ATOM TYPE 1
+                               Atom label = O
+                      L=0, number of zeta = 2
+                      L=1, number of zeta = 2
+                      L=2, number of zeta = 1
+            Number of atoms for this type = 1
+
+ READING ATOM TYPE 2
+                               Atom label = H
+                      L=0, number of zeta = 2
+                      L=1, number of zeta = 1
+            Number of atoms for this type = 3
+
+                        TOTAL ATOM NUMBER = 4
+
+ CARTESIAN COORDINATES ( UNIT =      1.88972612 Bohr )
+ atom                  x                  y                  z     mag
+    O     1.350000000000     2.338268590218     7.500000000000  0.0000
+    H     2.260000000006     2.518268590214     7.820000000011  0.0000
+    H     1.040000000005     1.458268590218     7.830000000013  0.0000
+    H     0.759999999999     3.038268590222     7.839999999987  0.0000
+
+ ATOMIC VELOCITIES
+ atom                 vx                 vy                 vz
+    O                  0                  0                  0
+    H                  0                  0                  0
+    H                  0                  0                  0
+    H                  0                  0                  0
+
+                     Cell volume (Bohr^3) = 2556.27
+                        Cell volume (A^3) = 378.799
+
+ Lattice vectors: (Cartesian coordinate: in unit of a_0)
+                 +5.4                  +0                  +0
+                 -2.7            +4.67654                  +0
+                   +0                  +0                 +15
+ Reciprocal vectors: (Cartesian coordinate: in unit of 2 pi/a_0)
+            +0.185185           +0.106917                  -0
+                   -0           +0.213833                  -0
+                   +0                  -0          +0.0666667
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                 #Read Pseudopotentials Files#                      |
+ | ABACUS supports norm-conserving (NC) pseudopotentials for both     |
+ | plane wave basis set and numerical atomic orbital basis set.       |
+ | In addition, ABACUS supports ultrasoft pseudopotentials (USPP)     |
+ | for plane wave basis set.                                          |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+                PAO radial cut off (Bohr) = 15
+
+                     Pseudopotential file = O_ONCV_PBE-1.0.upf
+                     Pseudopotential type = NC
+          Exchange-correlation functional = PBE
+                Nonlinear core correction = 0
+                        Valence electrons = 6
+                                     Lmax = 1
+                           Number of zeta = 0
+                     Number of projectors = 4
+                           L of projector = 0
+                           L of projector = 0
+                           L of projector = 1
+                           L of projector = 1
+                PAO radial cut off (Bohr) = 15
+
+                     Pseudopotential file = H_ONCV_PBE-1.0.upf
+                     Pseudopotential type = NC
+          Exchange-correlation functional = PBE
+                Nonlinear core correction = 0
+                        Valence electrons = 1
+                                     Lmax = 0
+                           Number of zeta = 0
+                     Number of projectors = 2
+                           L of projector = 0
+                           L of projector = 0
+         Number of pseudo atomic orbitals = 0
+               Occupied electronic states = 4
+                 Number of basis (NLOCAL) = 28
+     Number of electronic states (NBANDS) = 6
+ XC:	gga_x_pbe	gga_c_pbe
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |           #Setup Plane Waves of Charge/Potential#                  |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP PLANE WAVES FOR CHARGE/POTENTIAL
+  Energy cutoff for charge/potential (Ry) = 240
+            FFT grid for charge/potential = [ 54, 54, 144 ]
+           Number of FFT grids this proc. = 209952
+                Division for big FFT grid = [ 3, 3, 4 ]
+      FFT (big) grid for charge/potential = [ 18, 18, 36 ]
+     Number of FFT (big) grids this proc. = 5832
+                    Number of plane waves = 160513
+        Number of sticks on FFT x-y plane = 1723
+
+ PARALLEL PW FOR CHARGE/POTENTIAL
+     PROC   COLUMNS(POT)             PW
+        1            862          80262
+        2            861          80251
+ --------------- SUM -------------------
+        2           1723         160513
+
+                            Number of |g| = 6829
+                                  Max |g| = 21.7087
+                                  Min |g| = 0.0457247
+ DONE : SETUP UNITCELL Time : 0.0615476 (SEC)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                       #Setup K-points#                             |
+ | We setup the k-points according to input parameters.               |
+ | The reduced k-points are set according to symmetry operations.     |
+ | We treat the spin as another set of k-points.                      |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+ SETUP K-POINTS
+                                    nspin = 1
+                   Input type of k points = Monkhorst-Pack(Gamma)
+                                   nkstot = 1
+           Number of irreducible k-points = 1
+
+ K-POINTS REDUCTION ACCORDING TO SYMMETRY
+     IBZ    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT  ibz2bz
+       1  0.00000000  0.00000000  0.00000000  1.0000       0
+
+                               nkstot now = 1
+ K-POINTS DIRECT COORDINATES
+ KPOINTS    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  1.0000
+
+ Write K-point information to file: OUT.MT/KPT.info
+
+       Number of k-points in this process = 1
+       Minimum distributed k-point number = 1
+
+ K-POINTS CARTESIAN COORDINATES
+ KPOINTS CARTESIAN_X CARTESIAN_Y CARTESIAN_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  2.0000
+
+
+ K-POINTS DIRECT COORDINATES
+ KPOINTS    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  2.0000
+
+ DONE : INIT K-POINTS Time : 0.0624937 (SEC)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ | Setup charge mixing parameters                                     |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+                              mixing_type = broyden
+                              mixing_beta = 0.35
+                               mixing_gg0 = 1
+                           mixing_gg0_min = 0.1
+                              mixing_ndim = 8
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |              #Setup Plane Waves of Wave Functions#                 |
+ | Use the kinetic energy cutoff and the lattice vectors to generate  |
+ | the dimensions of FFT grid, which is used to represent the wave    |
+ | functions of electrons.                                            |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP PLANE WAVES FOR WAVE FUNCTIONS
+     Energy cutoff for wavefunc (unit:Ry) = 60
+              FFT grid for wave functions = [ 54, 54, 144 ]
+              Number of total plane waves = 20037
+        Number of sticks on FFT x-y plane = 433
+
+ PARALLEL PW FOR WAVE FUNCTIONS
+     PROC   COLUMNS(POT)             PW
+        1            216          10018
+        2            217          10019
+ --------------- sum -------------------
+        2            433          20037
+ DONE : INIT PLANEWAVE Time : 0.0757538 (SEC)
+
+                                 init_chg = atomic
+ SET NONLOCAL PSEUDOPOTENTIAL PROJECTORS FOR ELEMENT O
+ SET NONLOCAL PSEUDOPOTENTIAL PROJECTORS FOR ELEMENT H
+ Max number of nonlocal projectors (all elements) = 4
+
+ ABACUS: LCAO dense-matrix memory estimate (lower bound)
+   NLOCAL=28  nbands=6  nspin=1  nks=1  gamma_only=false  solver=scalapack_gvx
+   required (full matrices, one copy): H 12.25 KB + S 12.25 KB + DMK 12.25 KB + Psi 2.62 KB
+     = 39.38 KB total
+
+ DONE : CHARGE Time : 0.234071 (SEC)
+
+ DONE : POTENTIALS Time : 0.313756 (SEC)
+
+ ================================================================
+ SELF-CONSISTENT
+ ================================================================
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                    #Search Adjacent Atoms#                         |
+ | Set the adjacent atoms for each atom and set the periodic boundary |
+ | condition for the atoms on real space FFT grid. For k-dependent    |
+ | algorithm, we also need to set the sparse H and S matrix element   |
+ | for each atom.                                                     |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP SEARCHING RADIUS
+         Orbital max radius cutoff (Bohr) = 6
+  Nonlocal proj. max radius cutoff (Bohr) = 1.5
+                     Search radius (Bohr) = 15
+ SEARCH ADJACENT ATOMS
+                  searching radius (Bohr) = 15
+          Radius (unit: lattice constant) = 7.94
+                      Max number of cells = [ 3, 3, 2 ]
+                      Min number of cells = [ 2, 2, 1 ]
+                 Min coordinates of atoms = [ -15.4, -7.89, -7.5 ]
+                 Max coordinates of atoms = [ 18.5, 12.4, 22.8 ]
+                   Number of needed cells = [ 5, 5, 3 ]
+                                ParaV.nnr = 2604
+ DONE : INIT SCF Time : 0.432602 (SEC)
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+[intermediate iterations omitted]
+ --> #ION MOVE#         1  #ELEC ITER#        34
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Write Charge density restart file to file: OUT.MT/MT-CHARGE-DENSITY.restart
+               Electron density deviation = 8.1972e-11
+ ----------------------------------------------------------
+      Energy           Rydberg                 eV
+ ----------------------------------------------------------
+  E_KohnSham     -35.1906405701       -478.7932280240
+  E_KS(sigma->0) -35.1906405701       -478.7932280240
+  E_Harris       -35.1906405696       -478.7932280170
+  E_band         -8.8796470773        -120.8137964800
+  E_one_elec     -79.6752909426       -1084.0379466269
+  E_Hartree      38.4257129402        522.8086456996
+  E_xc           -8.6186663330        -117.2629712896
+  E_Ewald        14.9829111752        203.8529646107
+  E_entropy(-TS) 0.0000000000         0.0000000000
+  E_descf        0.0000000000         0.0000000000
+  E_localpp      -103.2466267993      -1404.7424237498
+  E_exx          0.0000000000         0.0000000000
+  E_mt           -0.3053074100        -4.1539204178
+  E_Fermi        -0.5687143685        -7.7377559457
+  E_gap(k)       0.7499694897         10.2038583856
+ ----------------------------------------------------------
+
+ #SCF IS CONVERGED#
+ #TOTAL ENERGY# -478.79322802 eV
+ #FERMI ENERGY# -7.7377559457 eV
+The vacuum level is 25.755810202 eV
+ Write electrostatic potential to file: OUT.MT/potes.cube
+ Write Dipole data to file: OUT.MT/dipole_s1.txt
+ Total dipole moment
+                                   P_x(t) = 2.5639377694
+                                   P_y(t) = 4.4122960783
+                                   P_z(t) = 15.010693303
+ Total dipole moment norm
+                               |P_tot(t)| = 15.85443304
+ Write Eigenvalues and occupations to file: OUT.MT/eig_occ.txt
+
+ PARTS OF FORCE:
+
+
+ #OVERLAP    FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1        -0.1359046897        -0.3506854574       -14.2340449757
+        H1        13.3391888620         2.6438844913         4.6164200948
+        H2        -4.4720070603       -12.6657350360         4.6607574822
+        H3        -8.7312771120        10.3725360021         4.9568673986
+ -------------------------------------------------------------------------
+
+ #TVNL_DPHI  force#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1        -0.2822893541        -1.4395626172       -33.0588809712
+        H1        33.7194687655         6.7559472759        10.7115722478
+        H2       -11.2150922157       -31.7226804180        10.7016482297
+        H3       -22.2220871957        26.4062957594        11.6456604937
+ -------------------------------------------------------------------------
+
+ #VNL_DBETA  force#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1        -0.0098176000         0.0584365123         0.4137202291
+        H1        -0.3099671426        -0.0756203722        -0.1353600555
+        H2         0.1072475617         0.2846574878        -0.1222208511
+        H3         0.2125371809        -0.2674736280        -0.1561393225
+ -------------------------------------------------------------------------
+
+ #T_VNL      FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1        -0.2921069541        -1.3811261049       -32.6451607420
+        H1        33.4095016230         6.6803269038        10.5762121923
+        H2       -11.1078446540       -31.4380229302        10.5794273786
+        H3       -22.0095500149        26.1388221314        11.4895211712
+ -------------------------------------------------------------------------
+
+ #VL_dPHI    FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1         1.0786209692         2.0225080282       108.8109040710
+        H1       -50.0902138728        -9.9918151772       -16.1700737254
+        H2        16.6832346457        47.2347839115       -16.2127269610
+        H3        32.9523218335       -39.1308371148       -17.5222809453
+ -------------------------------------------------------------------------
+
+ #VL_dVL     FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1         0.1579171650         2.2806903586        32.5762002976
+        H1       -84.7948955184       -16.7244206455       -29.0672234241
+        H2        28.3248050785        80.3265366879       -29.4787133032
+        H3        55.6882108431       -66.0174374982       -31.4855673198
+ -------------------------------------------------------------------------
+
+ #EWALD      FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1        -0.8117649232        -2.9566748897       -93.6016686657
+        H1        88.5371064970        17.3410680346        30.2295164830
+        H2       -29.3895739613       -83.4549939243        30.5447875522
+        H3       -58.3357676125        69.0706007793        32.8273646305
+ -------------------------------------------------------------------------
+
+ #NLCC       FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1         0.0000000000         0.0000000000         0.0000000000
+        H1         0.0000000000         0.0000000000         0.0000000000
+        H2         0.0000000000         0.0000000000         0.0000000000
+        H3         0.0000000000         0.0000000000         0.0000000000
+ -------------------------------------------------------------------------
+
+ #SCC        FORCE#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1         0.0000000000         0.0000000000         0.0000000000
+        H1         0.0000000000         0.0000000000         0.0000000000
+        H2         0.0000000000         0.0000000000         0.0000000000
+        H3         0.0000000000         0.0000000000         0.0000000000
+ -------------------------------------------------------------------------
+
+ #TOTAL-FORCE (eV/Angstrom)#
+ -------------------------------------------------------------------------
+     Atoms              Force_x              Force_y              Force_z
+ -------------------------------------------------------------------------
+        O1        -0.0032387191        -0.3852902025        -0.3687716275
+        H1         0.4006872939        -0.0509585323         0.1215689578
+        H2         0.0386137669         0.0025665812         0.0350264565
+        H3        -0.4360623417         0.4336821536         0.2121762132
+ -------------------------------------------------------------------------
+                Net force vector (eV/Ang) = [ +1.1433e-06, +8.5510e-06, +1.7498e-02 ]
+                     Total drift (ev/Ang) = +1.7498e-02
+
+ FORCE INVALID TABLE.
+     atom    x    y    z
+       +0    0    0    0
+       +1    0    0    0
+       +2    0    0    0
+       +3    0    0    0
+
+ PARTS OF STRESS:
+
+
+ #OVERLAP  STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+         78.8871355134         0.9070560504        -0.7438040913
+          0.9070560504        79.7608756042         0.8163699634
+         -0.7438040913         0.8163699634        19.8819063827
+ ----------------------------------------------------------------
+
+ #T        STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+        200.3392646004         1.6466532017        -1.9721017685
+          1.6466532017       201.7931727857         2.8404383347
+         -1.9721017685         2.8404383347        46.1822276240
+ ----------------------------------------------------------------
+
+ #VNL      STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+         -1.8640507258        -0.0059041796         0.0358030830
+         -0.0059041796        -1.9090031654        -0.0896788106
+          0.0358030830        -0.0896788106        -0.5783387317
+ ----------------------------------------------------------------
+
+ #T_VNL    STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+        198.4752138746         1.6407490221        -1.9362986855
+          1.6407490221       199.8841696203         2.7507595241
+         -1.9362986855         2.7507595241        45.6038888923
+ ----------------------------------------------------------------
+
+ #VL_dPHI  STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+      -1303.8335518563        -4.2964831368         4.6013777636
+         -4.2964831368     -1307.7995406369        -5.4468778543
+          4.6013777636        -5.4468778543      -929.5593383051
+ ----------------------------------------------------------------
+
+ #VL_dVL   STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+       2840.0627514272        -4.8559020536         3.9010221080
+         -4.8559020536      2835.5581606753        -4.7040070245
+          3.9010221080        -4.7040070245      6866.1449803461
+ ----------------------------------------------------------------
+
+ #HAR      STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+      -3124.7423107872         1.1070955737        -0.7500248349
+          1.1070955737     -3123.6676873212         0.8000578337
+         -0.7500248349         0.8000578337     -4807.9974349023
+ ----------------------------------------------------------------
+
+ #EWALD    STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+       1130.0046254232         4.2970225378        -5.0791202071
+          4.2970225378      1133.7758155745         6.3148104560
+         -5.0791202071         6.3148104560     -1401.5600166304
+ ----------------------------------------------------------------
+
+ #cc       STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+          0.0000000000         0.0000000000         0.0000000000
+          0.0000000000         0.0000000000         0.0000000000
+          0.0000000000         0.0000000000         0.0000000000
+ ----------------------------------------------------------------
+
+ #XC       STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+        487.0945533820         0.0308112551        -0.0240308242
+          0.0308112551       487.1237732629         0.0271837370
+         -0.0240308242         0.0271837370       485.1330948729
+ ----------------------------------------------------------------
+
+ #TOTAL    STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+         -6.3156211701        -1.1696507579         0.0000000000
+         -1.1696507579        -7.6284713735         0.0000000000
+          0.0000000000         0.0000000000         0.0000000000
+ ----------------------------------------------------------------
+
+ #TOTAL-STRESS (kbar)#
+ ----------------------------------------------------------------
+              Stress_x             Stress_y             Stress_z
+ ----------------------------------------------------------------
+         -6.3156211701        -1.1696507579         0.0000000000
+         -1.1696507579        -7.6284713735         0.0000000000
+          0.0000000000         0.0000000000         0.0000000000
+ ----------------------------------------------------------------
+ #TOTAL-PRESSURE# (EXCLUDE KINETIC PART OF IONS): -4.648031 kbar
+
+ --------------------------------------------
+ !FINAL_ETOT_IS -478.7932280239958232 eV

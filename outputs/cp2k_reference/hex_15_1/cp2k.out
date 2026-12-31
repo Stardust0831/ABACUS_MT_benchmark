@@ -1,0 +1,165 @@
+ CP2K| version string:                                       CP2K version 2026.2
+ CP2K| source code revision number:                                   67b5da876d
+ CP2K| cp2kflags: omp libint fftw3 libxc elpa parallel scalapack mpi_f08 cosma l
+ CP2K|            ibxs libxsmm dbcsr_acc plumed2 spglib libdftd4 dftd4_v4_2 s_df
+ CP2K|            ftd3 mctc-lib tblite libvori libbqb offload_cuda spla_gemm_off
+ CP2K|            floading cusolvermp cusolvermp_nccl hdf5
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Input file name                                                    mt.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                        BASIS_MOLOPT
+ GLOBAL| Potential file name                                      GTH_POTENTIALS
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                         mt
+ GLOBAL| Run type                                                         ENERGY
+ GLOBAL| FFT library                                                       FFTW3
+ GLOBAL| Diagonalization library                                        cuSOLVER
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      SPLA
+ GLOBAL| Direct generalized diagonalization requested                          F
+ GLOBAL| Minimum matrix size for cuSOLVER diagonalization                     64
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                     COSMA
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| FFTs using library dependent lengths                                  F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             1
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name               AMD Ryzen Threadripper PRO 5995WX 64-Cores
+ GLOBAL| CPUID                                                              1002
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            263883352     263883352     263883352     263883352
+ MEMORY| MemFree             188991984     188991984     188991984     188991984
+ MEMORY| Buffers               1198364       1198364       1198364       1198364
+ MEMORY| Cached               22634924      22634924      22634924      22634924
+ MEMORY| Slab                  7565760       7565760       7565760       7565760
+ MEMORY| SReclaimable          3224732       3224732       3224732       3224732
+ MEMORY| MemLikelyFree       216050004     216050004     216050004     216050004
+
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2026)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   2
+                             - Atoms:                                          4
+                             - Shell sets:                                     4
+                             - Shells:                                        14
+                             - Primitive Cartesian functions:                 20
+                             - Cartesian basis functions:                     29
+                             - Spherical basis functions:                     28
+
+  Maximum angular momentum of- Orbital basis functions:                        2
+                             - Local part of the GTH pseudopotential:          2
+                             - Non-local part of the GTH pseudopotential:      0
+
+
+ SCF PARAMETERS         Density guess:                                    ATOMIC
+                        --------------------------------------------------------
+                        max_scf:                                              80
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-07
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       0.00E+00
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        --------------------------------------------------------
+                        No outer SCF
+
+ Extrapolation method: initial_guess
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 28
+ Number of independent orbital functions:                                     28
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.4     0.38190623       -16.4452581402 -1.64E+01
+     2 OT DIIS     0.80E-01    0.1     0.15959865       -17.0303464665 -5.85E-01
+     3 OT DIIS     0.80E-01    0.1     0.06482533       -17.1405993590 -1.10E-01
+     4 OT DIIS     0.80E-01    0.1     0.01981858       -17.1766903606 -3.61E-02
+     5 OT DIIS     0.80E-01    0.1     0.01171199       -17.1795619004 -2.87E-03
+     6 OT DIIS     0.80E-01    0.1     0.00399722       -17.1813370264 -1.78E-03
+     7 OT DIIS     0.80E-01    0.1     0.00144336       -17.1815444931 -2.07E-04
+     8 OT DIIS     0.80E-01    0.2     0.00062079       -17.1815655418 -2.10E-05
+     9 OT DIIS     0.80E-01    0.1     0.00021607       -17.1815709736 -5.43E-06
+    10 OT DIIS     0.80E-01    0.2     0.00011154       -17.1815714389 -4.65E-07
+    11 OT DIIS     0.80E-01    0.1     0.00005637       -17.1815715367 -9.78E-08
+    12 OT DIIS     0.80E-01    0.1     0.00001983       -17.1815715745 -3.78E-08
+    13 OT DIIS     0.80E-01    0.1     0.00000764       -17.1815715795 -4.93E-09
+    14 OT DIIS     0.80E-01    0.2     0.00000379       -17.1815715801 -6.76E-10
+    15 OT DIIS     0.80E-01    0.1     0.00000137       -17.1815715803 -1.95E-10
+    16 OT DIIS     0.80E-01    0.1     0.00000080       -17.1815715804 -1.91E-11
+    17 OT DIIS     0.80E-01    0.2     0.00000037       -17.1815715804 -8.15E-12
+    18 OT DIIS     0.80E-01    0.1     0.00000009       -17.1815715804 -2.07E-12
+
+  *** SCF run converged in    18 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999177        0.0000000823
+  Core density on regular grids:                8.9999999999       -0.0000000001
+  Total charge density on r-space grids:        1.0000000822
+  Total charge density g-space grids:           1.0000000822
+
+  Overlap energy of the core charge distribution:               0.00000004130134
+  Self energy of the core charge distribution:                -45.75762895560705
+  Core Hamiltonian energy:                                     13.21138425690244
+  Hartree energy:                                              19.67238441731477
+  Exchange-correlation energy:                                 -4.30771134027250
+
+  Total energy:                                               -17.18157158036099
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -17.181571580360995

@@ -1,0 +1,85 @@
+label,basis,geometry,method,symmetry,step,h,cutoff,ranks,axis,status,job,printed_force,axis_error,converged,point_group,nops,energy,O1x,O1y,O1z,H1x,H1y,H1z,H2x,H2y,H2z
+lcao_legal_mt_2d_sym0_i0,lcao,legal,mt_2d,0,0,0.002,60,2,pcc_2d_axis 2,0,axis-old,True,False,True,,,-466.0122566134986,0.0,0.0,-1.2707664369,0.7550754328,0.0,0.6353832185,-0.7550754328,0.0,0.6353832185
+lcao_legal_mt_2d_sym1_i0,lcao,legal,mt_2d,1,0,0.002,60,2,pcc_2d_axis 2,0,axis-old,True,False,True,C_2v,4,-466.0122563862838,0.0,0.0,-1.2707787734,0.7550757125,0.0,0.6353893867,-0.7550757125,0.0,0.6353893867
+lcao_mix_mt_2d_sym0_i0,lcao,mix,mt_2d,0,0,0.002,60,2,pcc_2d_axis 2,0,axis-old,True,False,True,,,-465.8880102425582,0.0079022889,0.0,0.0649107556,1.2712255602,0.0,-1.3243811415,-1.2791278491,0.0,1.2594703859
+lcao_mix_mt_2d_sym1_i0,lcao,mix,mt_2d,1,0,0.002,60,2,pcc_2d_axis 2,0,axis-old,True,False,True,C_2v,4,-465.8881268100468,0.0364843771,0.0,0.0364843771,1.2655077149,0.0,-1.3019920919,-1.3019920919,0.0,1.2655077149
+pw_legal_mt_2d_sym0_i0,pw,legal,mt_2d,0,0,0.002,55,2,pcc_2d_axis 2,0,axis-old,True,False,True,,,-466.3594523331678,0.0,0.0,-0.6433552976,0.3845584685,0.0,0.3216776474,-0.3845584327,0.0,0.3216776502
+pw_legal_mt_2d_sym1_i0,pw,legal,mt_2d,1,0,0.002,55,2,pcc_2d_axis 2,0,axis-old,True,False,True,C_2v,4,-466.3594523331624,0.0,0.0,-0.6433549889,0.384558433,0.0,0.3216774945,-0.384558433,0.0,0.3216774945
+pw_mix_mt_2d_sym0_i0,pw,mix,mt_2d,0,0,0.002,55,2,pcc_2d_axis 2,0,axis-old,True,False,True,,,-466.228412593101,0.4581946423,0.0,0.5059018284,0.7966909556,0.0,-1.2892556789,-1.2548855979,0.0,0.7833538504
+pw_mix_mt_2d_sym1_i0,pw,mix,mt_2d,1,0,0.002,55,2,pcc_2d_axis 2,0,axis-old,True,False,True,C_2v,4,-466.2285438430569,0.4821589246,0.0,0.4821589246,0.7901923728,0.0,-1.2723512975,-1.2723512975,0.0,0.7901923728
+lcao_legal_mt_2d_sym0_i-1,lcao,legal,mt_2d,0,-1,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.0109419959994,,,,,,,,,
+lcao_legal_mt_2d_sym0_i-2,lcao,legal,mt_2d,0,-2,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.0095397041205,,,,,,,,,
+lcao_legal_mt_2d_sym0_i0,lcao,legal,mt_2d,0,0,0.002,60,2,pcc_2d_axis 2,0,axis-interim,True,False,True,,,-466.0122566134986,0.0,0.0,-1.2707664369,0.7550754328,0.0,0.6353832185,-0.7550754328,0.0,0.6353832185
+lcao_legal_mt_2d_sym0_i1,lcao,legal,mt_2d,0,1,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.0134837851344,,,,,,,,,
+lcao_legal_mt_2d_sym0_i2,lcao,legal,mt_2d,0,2,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.014623825209,,,,,,,,,
+lcao_legal_mt_2d_sym1_i0,lcao,legal,mt_2d,1,0,0.002,60,2,pcc_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.0122563862838,0.0,0.0,-1.2707787734,0.7550757125,0.0,0.6353893867,-0.7550757125,0.0,0.6353893867
+lcao_legal_mt_2d_sym1_i0_canonical,lcao,legal,mt_2d,1,0,0.002,60,2,isolated_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.0122563862838,0.0,0.0,-1.2707787734,0.7550757125,0.0,0.6353893867,-0.7550757125,0.0,0.6353893867
+lcao_legal_mt_2d_sym1_i0_x,lcao,legal,mt_2d,1,0,0.002,60,2,isolated_2d_axis 0,0,axis-interim,True,False,True,C_2v,4,-466.0481450624279,0.0,0.0,-1.330883532,0.7438972832,0.0,0.665441766,-0.7438972832,0.0,0.665441766
+lcao_legal_mt_2d_sym1_i0_y,lcao,legal,mt_2d,1,0,0.002,60,2,isolated_2d_axis 1 / pcc_2d_axis 1,0,axis-interim,True,False,True,C_2v,4,-466.0476601237639,0.0,0.0,-1.33155256,0.7425823383,0.0,0.66577628,-0.7425823383,0.0,0.66577628
+lcao_legal_pcc_2d_sym1_i0,lcao,legal,pcc_2d,1,0,0.002,60,2,pcc_2d_axis 2 / isolated_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.0136035527192,0.0,0.0,-1.2738112843,0.7538493484,0.0,0.6369056422,-0.7538493484,0.0,0.6369056422
+lcao_legal_pcc_2d_sym1_i0_legacy,lcao,legal,pcc_2d,1,0,0.002,60,2,pcc_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.0136035527192,0.0,0.0,-1.2738112843,0.7538493484,0.0,0.6369056422,-0.7538493484,0.0,0.6369056422
+lcao_mix_mt_2d_sym0_i-1,lcao,mix,mt_2d,0,-1,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-465.890649482154,,,,,,,,,
+lcao_mix_mt_2d_sym0_i-2,lcao,mix,mt_2d,0,-2,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-465.8932698470092,,,,,,,,,
+lcao_mix_mt_2d_sym0_i0,lcao,mix,mt_2d,0,0,0.002,60,2,pcc_2d_axis 2,0,axis-interim,True,False,True,,,-465.8880102425582,0.0079022889,0.0,0.0649107556,1.2712255602,0.0,-1.3243811415,-1.2791278491,0.0,1.2594703859
+lcao_mix_mt_2d_sym0_i1,lcao,mix,mt_2d,0,1,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-465.8853519856559,,,,,,,,,
+lcao_mix_mt_2d_sym0_i2,lcao,mix,mt_2d,0,2,0.002,60,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-465.8826746565549,,,,,,,,,
+lcao_mix_mt_2d_sym1_i0,lcao,mix,mt_2d,1,0,0.002,60,2,pcc_2d_axis 2,1,axis-interim,False,True,False,C_2v,4,,,,,,,,,,
+lcao_mix_mt_2d_sym1_i0_canonical,lcao,mix,mt_2d,1,0,0.002,60,2,isolated_2d_axis 2,1,axis-interim,False,True,False,C_2v,4,,,,,,,,,,
+lcao_mix_pcc_2d_sym1_i0,lcao,mix,pcc_2d,1,0,0.002,60,2,isolated_2d_axis 2,1,axis-interim,False,True,False,C_2v,4,,,,,,,,,,
+pw_legal_mt_2d_sym0_i-1,pw,legal,mt_2d,0,-1,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.3587686623354,,,,,,,,,
+pw_legal_mt_2d_sym0_i-2,pw,legal,mt_2d,0,-2,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.3580048602125,,,,,,,,,
+pw_legal_mt_2d_sym0_i0,pw,legal,mt_2d,0,0,0.002,55,2,pcc_2d_axis 2,0,axis-interim,True,False,True,,,-466.3594523331678,0.0,0.0,-0.6433552976,0.3845584685,0.0,0.3216776474,-0.3845584327,0.0,0.3216776502
+pw_legal_mt_2d_sym0_i1,pw,legal,mt_2d,0,1,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.3600558893477,,,,,,,,,
+pw_legal_mt_2d_sym0_i2,pw,legal,mt_2d,0,2,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.3605795379959,,,,,,,,,
+pw_legal_mt_2d_sym1_i0,pw,legal,mt_2d,1,0,0.002,55,2,pcc_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.3594523331624,0.0,0.0,-0.6433549889,0.384558433,0.0,0.3216774945,-0.384558433,0.0,0.3216774945
+pw_legal_mt_2d_sym1_i0_canonical,pw,legal,mt_2d,1,0,0.002,55,2,isolated_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.3594523331624,0.0,0.0,-0.6433549889,0.384558433,0.0,0.3216774945,-0.384558433,0.0,0.3216774945
+pw_legal_mt_2d_sym1_i0_x,pw,legal,mt_2d,1,0,0.002,55,2,isolated_2d_axis 0,0,axis-interim,True,False,True,C_2v,4,-466.3863420855691,0.0,0.0,-0.6887414957,0.3737174596,0.0,0.3443707479,-0.3737174596,0.0,0.3443707479
+pw_legal_mt_2d_sym1_i0_y,pw,legal,mt_2d,1,0,0.002,55,2,isolated_2d_axis 1 / pcc_2d_axis 1,0,axis-interim,True,False,True,C_2v,4,-466.3856668493285,0.0,0.0,-0.6894325504,0.3723021973,0.0,0.3447162752,-0.3723021973,0.0,0.3447162752
+pw_legal_pcc_2d_sym1_i0,pw,legal,pcc_2d,1,0,0.002,55,2,pcc_2d_axis 2 / isolated_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.3604684278315,0.0,0.0,-0.6455622977,0.3835548059,0.0,0.3227811488,-0.3835548059,0.0,0.3227811488
+pw_legal_pcc_2d_sym1_i0_legacy,pw,legal,pcc_2d,1,0,0.002,55,2,pcc_2d_axis 2,0,axis-interim,True,False,True,C_2v,4,-466.3604684278315,0.0,0.0,-0.6455622977,0.3835548059,0.0,0.3227811488,-0.3835548059,0.0,0.3227811488
+pw_mix_mt_2d_sym0_i-1,pw,mix,mt_2d,0,-1,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.2309820796578,,,,,,,,,
+pw_mix_mt_2d_sym0_i-2,pw,mix,mt_2d,0,-2,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.2335332699747,,,,,,,,,
+pw_mix_mt_2d_sym0_i0,pw,mix,mt_2d,0,0,0.002,55,2,pcc_2d_axis 2,0,axis-interim,True,False,True,,,-466.228412593101,0.4581946423,0.0,0.5059018284,0.7966909556,0.0,-1.2892556789,-1.2548855979,0.0,0.7833538504
+pw_mix_mt_2d_sym0_i1,pw,mix,mt_2d,0,1,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.225824879364,,,,,,,,,
+pw_mix_mt_2d_sym0_i2,pw,mix,mt_2d,0,2,0.002,55,2,isolated_2d_axis 2,0,axis-interim,False,False,True,,,-466.223218941588,,,,,,,,,
+pw_mix_mt_2d_sym1_i0,pw,mix,mt_2d,1,0,0.002,55,2,pcc_2d_axis 2,1,axis-interim,False,True,False,C_2v,4,,,,,,,,,,
+pw_mix_mt_2d_sym1_i0_canonical,pw,mix,mt_2d,1,0,0.002,55,2,isolated_2d_axis 2,1,axis-interim,False,True,False,C_2v,4,,,,,,,,,,
+pw_mix_pcc_2d_sym1_i0,pw,mix,pcc_2d,1,0,0.002,55,2,isolated_2d_axis 2,1,axis-interim,False,True,False,C_2v,4,,,,,,,,,,
+lcao_legal_mt_2d_sym0_i-1,lcao,legal,mt_2d,0,-1,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.0109419959994,,,,,,,,,
+lcao_legal_mt_2d_sym0_i-2,lcao,legal,mt_2d,0,-2,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.0095397041205,,,,,,,,,
+lcao_legal_mt_2d_sym0_i0,lcao,legal,mt_2d,0,0,0.002,60,2,pcc_2d_axis 2,0,axis-new,True,False,True,,,-466.0122566134986,0.0,0.0,-1.2707664369,0.7550754328,0.0,0.6353832185,-0.7550754328,0.0,0.6353832185
+lcao_legal_mt_2d_sym0_i1,lcao,legal,mt_2d,0,1,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.0134837851344,,,,,,,,,
+lcao_legal_mt_2d_sym0_i2,lcao,legal,mt_2d,0,2,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.014623825209,,,,,,,,,
+lcao_legal_mt_2d_sym1_i0,lcao,legal,mt_2d,1,0,0.002,60,2,pcc_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.0122563862838,0.0,0.0,-1.2707787734,0.7550757125,0.0,0.6353893867,-0.7550757125,0.0,0.6353893867
+lcao_legal_mt_2d_sym1_i0_canonical,lcao,legal,mt_2d,1,0,0.002,60,2,isolated_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.0122563862838,0.0,0.0,-1.2707787734,0.7550757125,0.0,0.6353893867,-0.7550757125,0.0,0.6353893867
+lcao_legal_mt_2d_sym1_i0_x,lcao,legal,mt_2d,1,0,0.002,60,2,isolated_2d_axis 0,0,axis-new,True,False,True,C_2v,4,-466.0481450624279,0.0,0.0,-1.330883532,0.7438972832,0.0,0.665441766,-0.7438972832,0.0,0.665441766
+lcao_legal_mt_2d_sym1_i0_y,lcao,legal,mt_2d,1,0,0.002,60,2,isolated_2d_axis 1 / pcc_2d_axis 1,0,axis-new,True,False,True,C_2v,4,-466.0476601237639,0.0,0.0,-1.33155256,0.7425823383,0.0,0.66577628,-0.7425823383,0.0,0.66577628
+lcao_legal_pcc_2d_sym1_i0,lcao,legal,pcc_2d,1,0,0.002,60,2,pcc_2d_axis 2 / isolated_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.0136035527192,0.0,0.0,-1.2738112843,0.7538493484,0.0,0.6369056422,-0.7538493484,0.0,0.6369056422
+lcao_legal_pcc_2d_sym1_i0_legacy,lcao,legal,pcc_2d,1,0,0.002,60,2,pcc_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.0136035527192,0.0,0.0,-1.2738112843,0.7538493484,0.0,0.6369056422,-0.7538493484,0.0,0.6369056422
+lcao_mix_mt_2d_sym0_i-1,lcao,mix,mt_2d,0,-1,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-465.890649482154,,,,,,,,,
+lcao_mix_mt_2d_sym0_i-2,lcao,mix,mt_2d,0,-2,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-465.8932698470092,,,,,,,,,
+lcao_mix_mt_2d_sym0_i0,lcao,mix,mt_2d,0,0,0.002,60,2,pcc_2d_axis 2,0,axis-new,True,False,True,,,-465.8880102425582,0.0079022889,0.0,0.0649107556,1.2712255602,0.0,-1.3243811415,-1.2791278491,0.0,1.2594703859
+lcao_mix_mt_2d_sym0_i1,lcao,mix,mt_2d,0,1,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-465.8853519856559,,,,,,,,,
+lcao_mix_mt_2d_sym0_i2,lcao,mix,mt_2d,0,2,0.002,60,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-465.8826746565549,,,,,,,,,
+lcao_mix_mt_2d_sym1_i0,lcao,mix,mt_2d,1,0,0.002,60,2,pcc_2d_axis 2,1,axis-new,False,True,False,C_2v,4,,,,,,,,,,
+lcao_mix_mt_2d_sym1_i0_canonical,lcao,mix,mt_2d,1,0,0.002,60,2,isolated_2d_axis 2,1,axis-new,False,True,False,C_2v,4,,,,,,,,,,
+lcao_mix_pcc_2d_sym1_i0,lcao,mix,pcc_2d,1,0,0.002,60,2,isolated_2d_axis 2,1,axis-new,False,True,False,C_2v,4,,,,,,,,,,
+pw_legal_mt_2d_sym0_i-1,pw,legal,mt_2d,0,-1,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.3587686623354,,,,,,,,,
+pw_legal_mt_2d_sym0_i-2,pw,legal,mt_2d,0,-2,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.3580048602125,,,,,,,,,
+pw_legal_mt_2d_sym0_i0,pw,legal,mt_2d,0,0,0.002,55,2,pcc_2d_axis 2,0,axis-new,True,False,True,,,-466.3594523331678,0.0,0.0,-0.6433552976,0.3845584685,0.0,0.3216776474,-0.3845584327,0.0,0.3216776502
+pw_legal_mt_2d_sym0_i1,pw,legal,mt_2d,0,1,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.3600558893477,,,,,,,,,
+pw_legal_mt_2d_sym0_i2,pw,legal,mt_2d,0,2,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.3605795379959,,,,,,,,,
+pw_legal_mt_2d_sym1_i0,pw,legal,mt_2d,1,0,0.002,55,2,pcc_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.3594523331624,0.0,0.0,-0.6433549889,0.384558433,0.0,0.3216774945,-0.384558433,0.0,0.3216774945
+pw_legal_mt_2d_sym1_i0_canonical,pw,legal,mt_2d,1,0,0.002,55,2,isolated_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.3594523331624,0.0,0.0,-0.6433549889,0.384558433,0.0,0.3216774945,-0.384558433,0.0,0.3216774945
+pw_legal_mt_2d_sym1_i0_x,pw,legal,mt_2d,1,0,0.002,55,2,isolated_2d_axis 0,0,axis-new,True,False,True,C_2v,4,-466.3863420855691,0.0,0.0,-0.6887414957,0.3737174596,0.0,0.3443707479,-0.3737174596,0.0,0.3443707479
+pw_legal_mt_2d_sym1_i0_y,pw,legal,mt_2d,1,0,0.002,55,2,isolated_2d_axis 1 / pcc_2d_axis 1,0,axis-new,True,False,True,C_2v,4,-466.3856668493285,0.0,0.0,-0.6894325504,0.3723021973,0.0,0.3447162752,-0.3723021973,0.0,0.3447162752
+pw_legal_pcc_2d_sym1_i0,pw,legal,pcc_2d,1,0,0.002,55,2,pcc_2d_axis 2 / isolated_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.3604684278315,0.0,0.0,-0.6455622977,0.3835548059,0.0,0.3227811488,-0.3835548059,0.0,0.3227811488
+pw_legal_pcc_2d_sym1_i0_legacy,pw,legal,pcc_2d,1,0,0.002,55,2,pcc_2d_axis 2,0,axis-new,True,False,True,C_2v,4,-466.3604684278315,0.0,0.0,-0.6455622977,0.3835548059,0.0,0.3227811488,-0.3835548059,0.0,0.3227811488
+pw_mix_mt_2d_sym0_i-1,pw,mix,mt_2d,0,-1,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.2309820796578,,,,,,,,,
+pw_mix_mt_2d_sym0_i-2,pw,mix,mt_2d,0,-2,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.2335332699747,,,,,,,,,
+pw_mix_mt_2d_sym0_i0,pw,mix,mt_2d,0,0,0.002,55,2,pcc_2d_axis 2,0,axis-new,True,False,True,,,-466.228412593101,0.4581946423,0.0,0.5059018284,0.7966909556,0.0,-1.2892556789,-1.2548855979,0.0,0.7833538504
+pw_mix_mt_2d_sym0_i1,pw,mix,mt_2d,0,1,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.225824879364,,,,,,,,,
+pw_mix_mt_2d_sym0_i2,pw,mix,mt_2d,0,2,0.002,55,2,isolated_2d_axis 2,0,axis-new,False,False,True,,,-466.223218941588,,,,,,,,,
+pw_mix_mt_2d_sym1_i0,pw,mix,mt_2d,1,0,0.002,55,2,pcc_2d_axis 2,1,axis-new,False,True,False,C_2v,4,,,,,,,,,,
+pw_mix_mt_2d_sym1_i0_canonical,pw,mix,mt_2d,1,0,0.002,55,2,isolated_2d_axis 2,1,axis-new,False,True,False,C_2v,4,,,,,,,,,,
+pw_mix_pcc_2d_sym1_i0,pw,mix,pcc_2d,1,0,0.002,55,2,isolated_2d_axis 2,1,axis-new,False,True,False,C_2v,4,,,,,,,,,,

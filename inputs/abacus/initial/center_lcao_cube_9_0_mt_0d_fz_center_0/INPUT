@@ -1,0 +1,21 @@
+INPUT_PARAMETERS
+suffix MT
+calculation scf
+basis_type lcao
+pseudo_dir ../../../../pseudopotentials/
+symmetry 0
+assume_isolated mt_0d
+nelec 8
+nspin 1
+dft_functional pbe
+ecutwfc 60
+scf_thr 1e-11
+scf_nmax 100
+smearing_method fixed
+mixing_type broyden
+mixing_beta 0.35
+nbands 6
+device cpu
+orbital_dir ../../../../orbitals/
+ks_solver scalapack_gvx
+cal_force 1
